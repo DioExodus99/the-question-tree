@@ -4,6 +4,7 @@ Joe Lewis’s working thesis on using eight questions to choose a research direc
 
 - [Start with “Which?” and find an example for your role](THESIS.md#start-with-which)
 - [Use “Any?” to open several follow-up questions](THESIS.md#how-any-opens-a-bigger-branch)
+- [Browse the living log of question starters and invented examples](QUESTION_LOG.md)
 - [Read the standalone thesis](THESIS.md)
 - [Download the editable thesis for Word](The_Question_Tree_Thesis.docx)
 - [Use the research worksheet](WORKSHEET.md) or [download the editable Word worksheet](Question_Tree_Worksheet.docx)
