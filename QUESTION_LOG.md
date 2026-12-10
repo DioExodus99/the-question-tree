@@ -52,3 +52,11 @@ This is the living part of the Question Tree. Add an entry when a question chang
 **Invented example.** A prop maker has six sealed parcels. The manifest lists three round cases and three square cases. All round cases carry a circle sticker and all square ones a square sticker. If you already know the case shape, seeing the sticker tells you nothing more about which parcel contains the missing hat. The maker also knows the hat is in a round case marked “stage left.” Only one round case has that mark. Learning the stage mark narrows three possibilities to one.
 
 **Branch decision.** “Which parcels still fit the first clue?” establishes the starting set. “Does the second clue remove any of those parcels?” tests what it adds. “Where can we check the surviving parcel?” opens once there is a candidate to inspect. When the first two clues leave the same set, look for a mark that can distinguish its members.
+
+## Between two matching observations, what could have changed and changed back?
+
+**Invented example.** A workshop's weather vane points east in a noon photo and east again in a one o’clock photo. A student writes, “It pointed east for the whole hour.” A third photo, taken at 12:30, shows it pointing north. The three photos show that the vane turned at least once. They leave the number of turns open.
+
+**Try the word order first.** “Did the vane turn?” and “The vane did turn.” use exactly the same four words. The first asks for evidence. The second makes a claim that needs it. Four distinct words give 24 orders before checking which ones make sense.
+
+**Branch decision.** “Which directions do the two endpoint photos show?” establishes what is known. If both show east, “Where could we find a photo from the intervening hour?” opens the search. If it shows north, “When can we first place the vane away from east?” asks what the available times support. “Could a full turn fit between consecutive photos?” stays open until there is finer timing evidence or a bound on how quickly the vane can turn.
