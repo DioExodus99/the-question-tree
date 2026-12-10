@@ -16,6 +16,25 @@ When I decide which route to follow, I ask eight questions, even when one sounds
 
 The tree is a method for directing inquiry across fields. Each field supplies its own standards for an answer. The practice of designing a comparison that distinguishes rival explanations has a precedent in John Platt’s account of strong inference.[^1] For a field you are new to, pick a claim its practitioners debate. Find one example of what they accept as an answer and ask what would change their minds. Use that standard to choose your checks. The question tree also accommodates proofs, interpretations, designs and judgments about values. In those cases a next step might be a counterexample, a closer reading, a prototype or a conversation with the people affected.
 
+### Start with Which
+
+Use the tree whenever the next step depends on something you still need to learn. You can begin with one question in your own words. **Which?** is a useful opener when you have a choice to make. Keep “both,” “another possibility” and “too early to tell” available when they fit.
+
+| Who might use it? | A question they could start with |
+|---|---|
+| A student choosing a topic | Which of my questions could I investigate with the sources I can actually get? |
+| A teacher helping a stuck learner | Which step can you explain in your own words, and where do you first need help? |
+| A researcher comparing explanations | Which observation would make one explanation more plausible than the other? |
+| A designer choosing a prototype | Which handle can a person using one hand open on the first try? |
+| A historian checking a claim | Which source could show whether a proposed rule ever took effect? |
+| A community group making a decision | Whose experience is missing, and which choice might change if we heard it? |
+
+**Try three questions aloud.** “Which possibility should I look at first?” “What would help me tell?” “If I found that, where would I go next?” Write just the next branch that matters. A designer who wants a handle to be “better” can replace that word with “opens on the first try.” Someone who values comfort could ask about discomfort after repeated use. The same prototypes now invite different checks.
+
+**Change the wording to fit the job.** If you have no options yet, try “What else might explain this?” If timing matters, try “Before or after what?” If the conclusion seems too broad, try “Under which conditions would this change?” You can rephrase, reorder or add starters. When you develop a branch fully, return to the original eight perspectives and record the answers or gaps. “Which?” can help you enter or move between them.
+
+**A prompt for AI.** “I’m trying to decide ___. Ask me one question at a time in everyday language. Start with ‘Which?’ if there are choices. If I’m missing an option, help me name it. After I answer, ask what I could check and which branch that check would open.”
+
 ### What makes a branch grow?
 
 An observation starts a tree. A root states something you want to decide. A branch is a distinct question whose value or feasibility depends on an earlier answer. Label each connection with “If we establish ___, we can ask ___ because ___.” Write a second sentence for the outcome that would send you elsewhere. Two branches can open together. A missing answer can open a search for evidence while its dependent branch waits.
@@ -47,7 +66,7 @@ Give each distinct question four checks. Choose checks that fit the claim. For a
 
 **1. Name the kind of answer you need.** Write “I want to know ___ so that ___.” Decide what could answer it in this field. If your root mixes two aims, give each its own branch. “Does the device work?” and “Is its cost fair to users?” need different evidence and may involve different people.
 
-**2. Ask all eight questions at the root.** Put a source, a reason, or “unknown” beside each answer. Repeat for each child you investigate. An awkward question can uncover a hidden assumption. In a proof, “Who?” can identify whose convention defines two objects as equivalent.
+**2. Use the eight perspectives to examine the root.** Put a source, a reason, or “unknown” beside each answer. Repeat for each child you investigate. An awkward question can uncover a hidden assumption. In a proof, “Who?” can identify whose convention defines two objects as equivalent.
 
 **3. Label two routes before choosing one.** Write “If I establish ___, I can ask ___.” Include an outcome that would send you elsewhere. Select four checks appropriate to that branch. If both routes predict the same observation, invent a different comparison. If the disagreement concerns values, make the competing commitments explicit and ask whose judgment is needed.
 

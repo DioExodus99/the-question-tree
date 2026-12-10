@@ -1,15 +1,15 @@
 # My question tree
 ## An editable worksheet for one round of research
 
-**Start here.** Write something you noticed or want to change. A theory is optional. Work on paper, type in the cells, or dictate to a partner. Copy this sheet for each new question. Stop the clock when you can defend your next step.
+**Start with one question.** Try “Which ___?” when you have choices, or “What else might explain ___?” when you need ideas. Ask a partner or AI to give you one prompt at a time. Reword any prompt to suit your field.
 
 | Start with your own observation | Your words |
 |---|---|
-| I noticed… / I want to change… | |
-| My field and whose viewpoint matters… | |
-| My root question and what could answer it… | |
+| What I noticed or want to decide… | |
+| Whose viewpoint or criterion matters? | |
+| My question in my own words… | |
 
-### Ask all eight about this question
+### Use the eight perspectives when you explore a branch
 
 | Prompt | Your answer, evidence, or what is missing |
 |---|---|
@@ -22,9 +22,9 @@
 | If a condition or assumption changed, which answers would differ? | |
 | Can I decide yet, and how far does my answer reach? | |
 
-### Put the prerequisite on each branch
+### Which answer would open each branch?
 
-| Possible next question | Which answer opens it? | Open, waiting or parked? Why? |
+| Possible next question | If I find ___, I can ask… | Open, waiting or parked? Why? |
 |---|---|---|
 | Branch A | | |
 | Branch B | | |
