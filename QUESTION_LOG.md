@@ -44,3 +44,11 @@ This is the living part of the Question Tree. Add an entry when a question chang
 **Invented example.** In a picture-book scene an owl outside spots a mouse through a window. The scene shows only the owl’s view. It settles the first question for that moment. The mouse’s view is still open.
 
 **Branch decision.** Put the unresolved question on the tree. “Which way is the mouse facing?” asks for a detail in the drawing. “Does the next panel show the owl from the mouse’s seat?” asks for a second view. A panel from that seat could settle whether the owl is visible there.
+
+## Beyond what I already know, does this clue change my answer?
+
+**When to ask it.** Two clues can each seem useful because they repeat the same information. Give a reader the first clue, record what they can decide, then reveal the second. Ask which previously possible answers they can now rule out.
+
+**Invented example.** A prop maker has six sealed parcels. The manifest lists three round cases and three square cases. All round cases carry a circle sticker and all square ones a square sticker. If you already know the case shape, seeing the sticker tells you nothing more about which parcel contains the missing hat. The maker also knows the hat is in a round case marked “stage left.” Only one round case has that mark. Learning the stage mark narrows three possibilities to one.
+
+**Branch decision.** “Which parcels still fit the first clue?” establishes the starting set. “Does the second clue remove any of those parcels?” tests what it adds. “Where can we check the surviving parcel?” opens once there is a candidate to inspect. When the first two clues leave the same set, look for a mark that can distinguish its members.
