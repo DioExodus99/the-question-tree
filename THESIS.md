@@ -6,7 +6,7 @@ Drafted with AI assistance. The practice records are fictional.
 
 ### The claim
 
-I do **word math** before I put a question on the tree. I keep the words, count their possible orders, and read the arrangements to hear what each could mean. Then I choose a question. Its answer can open several branches. I give those questions different first words and say what each asks me to find out.
+I do **word math** before I put a question on the tree. I keep the words, count their possible orders, and read the arrangements to hear what each could mean. Then I choose a question. Its answer can open several branches. I change the opening word and the standpoint. What would another observer see?
 
 A beginner can start with a puzzling observation. To decide what to ask *next*, write down which earlier answer the new question depends on. When the answer arrives, follow the branch it opens. When the available answers fit two ideas, invent a way to tell them apart. An AI can propose possibilities. The learner decides what would count as evidence and whether the route is open.
 
@@ -19,6 +19,8 @@ When I decide which route to follow, I ask eight questions, even when one sounds
 The tree is a method for directing inquiry across fields. Each field supplies its own standards for an answer. The practice of designing a comparison that distinguishes rival explanations has a precedent in John Platt’s account of strong inference.[^1] For a field you are new to, pick a claim its practitioners debate. Find one example of what they accept as an answer and ask what would change their minds. Use that standard to choose your checks. The question tree also accommodates proofs, interpretations, designs and judgments about values. In those cases a next step might be a counterexample, a closer reading, a prototype or a conversation with the people affected.
 
 ### Word math in practice
+
+The tree’s greatest strength for me is being able to change both the question and the standpoint. I can ask what a witness saw, then give someone who arrived later only the trace it left. What could that person work out, and what would still be a guess?
 
 **“What does the fox say?”** Lay out five word cards, one each for what, does, the, fox, say. Use each card once. Slide “what” from the front to the end and read it aloud. **“Does the fox say what?”** The first question asks someone to supply the sound or line. The second can be an echo from someone who missed the line. In a puppet rehearsal, it could also mean “Does the fox say ‘what’?” The actor can check the script and answer yes or no. The quotation marks show which word the actor is checking. They add no word to the five cards.
 

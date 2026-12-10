@@ -6,6 +6,7 @@ Joe Lewis starts the Question Tree with “word math.” Before drawing the tree
 - [See how one question can have two readings](THESIS.md#when-one-question-has-two-readings) and [replay the 16-case example](word_math_example.py)
 - [Start with “Which?” and find an example for your role](THESIS.md#start-with-which)
 - [Use “Any?” to open several follow-up questions](THESIS.md#how-any-opens-a-bigger-branch)
+- [Change the observer and ask what the same evidence permits](QUESTION_LOG.md#from-the-trace-alone-what-could-an-outsider-work-out)
 - [Browse the living log of question starters and invented examples](QUESTION_LOG.md)
 - [Read the standalone thesis](THESIS.md)
 - [Download the editable thesis for Word](The_Question_Tree_Thesis.docx)

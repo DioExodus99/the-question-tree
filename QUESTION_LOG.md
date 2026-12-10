@@ -68,3 +68,15 @@ A student can use a rule when the exercise tells them which rule to use. In a mi
 **Invented example.** A student learns that a shop gives 10% off notebooks. On the practice sheet, a $10 notebook costs $9. On a new receipt there is a $10 notebook and a $10 pen. Applying the discount only to the notebook gives a $19 total. Writing $18 shows that the student knows how to take 10% off and used the rule on both items.
 
 **Open the next branch.** “Which line earned the discount?” checks the eligible case. “Where was the discount applied anyway?” checks the ineligible case. If both are right, “Would the same rule work on an unfamiliar receipt?” opens a transfer test. Keep each student's two decisions together. A correct total alone can hide two offsetting errors.
+
+## From the trace alone, what could an outsider work out?
+
+**Invented example.** Two ferry docks punch paper tickets. The clerk at East Dock knows where a traveler boarded. A historian inherits the tickets with the dock names covered. Both docks used a round punch on Fridays. Hand the historian a round Friday ticket: the clerk knew the answer, and the historian has two possibilities. Another ticket has a star punch. If the old log confirms that only West Dock used the star, that branch can close.
+
+**Try the standpoints.** “Which dock did the clerk stamp this at?” asks for a witnessed event. “Could the historian identify it from this mark alone?” limits the evidence. “When did the docks share a punch?” opens if two answers fit the mark. Decide what each observer can actually know before deciding the case.
+
+## Suppose two changes traded places. Which comparison is missing?
+
+**Invented example.** A library puts a large poster by the door and a small one by the stairs. More visitors stop at the door. The designer thinks the larger print helped. A wheelchair user points out that the route to the door is different. A visitor counter can tell where someone stopped, but its count gives no reason. Put the small poster at the door and the large one by the stairs in comparable time slots. Those two missing combinations let the library compare sizes at each location.
+
+**Branch decision.** “Where did people stop?” is answerable now. “Would the smaller sign also draw attention at the door?” needs a new observation. “Whose route still goes uncounted?” changes what the next observer needs to record.
