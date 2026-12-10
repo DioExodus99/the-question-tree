@@ -110,3 +110,11 @@ Follow one identifiable bird across visits. Predict its next landing before it b
 **Invented example.** A community theater posts the rehearsal room on a lobby sign. Tonight it says Blue. One possibility is that yesterday's sign stayed up. A second is that a volunteer checks the booking. A third is that a timer alternates Blue and Gold. Tomorrow's booking is Gold. At rehearsal the sign says Gold. That separates the volunteer and timer from the unchanged sign. Both surviving explanations predict Gold, so the sign gives us no reason to favor either one yet.
 
 **Open the next branch.** “Suppose the room stays Gold for a second night. What should the sign say?” Write down Gold for the volunteer and Blue for the alternating timer before checking. “Who can verify which room was actually booked?” opens the records branch. Without that answer, a wrong sign and a booking change could look identical. The new opening word, *Against*, asks the researcher to name the particular competing explanation each observation tests.
+
+## Alone, which clue leaves the odds unchanged but makes a second clue useful?
+
+**Invented example.** Two musicians each flip a fair coin privately. Heads means clap on beat one; tails means clap on beat three. Will they clap together? Four assignments are equally likely. Two produce a shared clap. Ask the drummer which beat they chose. Either answer still leaves a one-in-two chance of a shared clap. Asking only the bassist has the same limitation.
+
+**Open the branch.** Once the drummer says “three,” ask “Which beat did the bassist choose?” Three now settles the answer one way and one settles it the other way. Before the first reply, that very same bassist's answer could not settle anything. Either musician can supply the prerequisite. The useful evidence is the relation between their two answers.
+
+**How to use it.** When two separate questions each look uninformative, write out the possible answer pairs before pruning either branch. Mark which pairs change the conclusion. “Alone, what can this answer tell me?” checks a single clue. “Paired with what other answer would it decide the question?” identifies its possible partner. If the marks all stay the same, spend the second question elsewhere. The one-in-two calculation here depends on the coins being fair and independent.
