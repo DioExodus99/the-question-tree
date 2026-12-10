@@ -6,4 +6,4 @@ Joe Lewis’s working thesis on using eight questions to choose a research direc
 - [Download the editable thesis for Word](The_Question_Tree_Thesis.docx)
 - [Use the research worksheet](WORKSHEET.md) or [download the editable Word worksheet](Question_Tree_Worksheet.docx)
 
-The thesis includes a 40-minute lesson, a worked taste-study example, a library example with invented data, and a proposed test of learning and efficiency. The education study has yet to be run.
+The thesis shows how to adapt the eight prompts to proof, observation, interpretation, design and questions about values. A fictional board game illustrates how an answer opens a branch. A kite-spool puzzle lets learners practice on a new problem. It includes six brief examples across disciplines, a 40-minute lesson and a proposed test of learning and efficiency. All practice records are invented.
