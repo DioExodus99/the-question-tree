@@ -118,3 +118,9 @@ Follow one identifiable bird across visits. Predict its next landing before it b
 **Open the branch.** Once the drummer says “three,” ask “Which beat did the bassist choose?” Three now settles the answer one way and one settles it the other way. Before the first reply, that very same bassist's answer could not settle anything. Either musician can supply the prerequisite. The useful evidence is the relation between their two answers.
 
 **How to use it.** When two separate questions each look uninformative, write out the possible answer pairs before pruning either branch. Mark which pairs change the conclusion. “Alone, what can this answer tell me?” checks a single clue. “Paired with what other answer would it decide the question?” identifies its possible partner. If the marks all stay the same, spend the second question elsewhere. The one-in-two calculation here depends on the coins being fair and independent.
+
+## Holding one prediction fixed, what edit reverses the other?
+
+**Invented example.** Two bookshop clerks disagree about which parcel is processed first. One thinks the clerk picks the nearest parcel. The other thinks the clerk picks the oldest. Today the oldest parcel is also the nearest. Both explanations predict the same choice. Move the newer parcel closer without changing either arrival time. Write down both predictions before observing what happens. A different clerk, an urgent label, or moving the desk at the same time would make that comparison harder to interpret.
+
+**How to use it.** List the facts each rule reads. Pick a fact used by only one rule. Work out how much it must change before that rule switches its answer, and check that the other rule still gives its original answer. If several changes work, choose one a second observer can verify.
