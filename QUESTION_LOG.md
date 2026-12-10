@@ -60,3 +60,11 @@ This is the living part of the Question Tree. Add an entry when a question chang
 **Try the word order first.** “Did the vane turn?” and “The vane did turn.” use exactly the same four words. The first asks for evidence. The second makes a claim that needs it. Four distinct words give 24 orders before checking which ones make sense.
 
 **Branch decision.** “Which directions do the two endpoint photos show?” establishes what is known. If both show east, “Where could we find a photo from the intervening hour?” opens the search. If it shows north, “When can we first place the vane away from east?” asks what the available times support. “Could a full turn fit between consecutive photos?” stays open until there is finer timing evidence or a bound on how quickly the vane can turn.
+
+## Outside the practice example, when does the same rule still help?
+
+A student can use a rule when the exercise tells them which rule to use. In a mixed task they must also decide *when* to use it. Include cases where it applies and cases where applying it would give the wrong answer.
+
+**Invented example.** A student learns that a shop gives 10% off notebooks. On the practice sheet, a $10 notebook costs $9. On a new receipt there is a $10 notebook and a $10 pen. Applying the discount only to the notebook gives a $19 total. Writing $18 shows that the student knows how to take 10% off and used the rule on both items.
+
+**Open the next branch.** “Which line earned the discount?” checks the eligible case. “Where was the discount applied anyway?” checks the ineligible case. If both are right, “Would the same rule work on an unfamiliar receipt?” opens a transfer test. Keep each student's two decisions together. A correct total alone can hide two offsetting errors.
