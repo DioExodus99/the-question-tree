@@ -1,13 +1,13 @@
 # My question tree
 ## An editable worksheet for one round of research
 
-**Start with one question.** Try “Which ___?” when you have choices, or “What else might explain ___?” when you need ideas. Ask a partner or AI to give you one prompt at a time. Reword any prompt to suit your field.
+**Start with one question.** Try “Which ___?” when you have choices, or “What else might explain ___?” when you need ideas. Write two possible readings of your question. Try one set of facts on both.
 
 | Start with your own observation | Your words |
 |---|---|
 | What I noticed or want to decide… | |
 | Whose viewpoint or criterion matters? | |
-| My question in my own words… | |
+| My wording and its possible readings… | |
 
 ### Use the eight perspectives when you explore a branch
 
@@ -24,9 +24,9 @@
 
 ### Which answer would open each branch?
 
-Try “Any cases where ___?” Record a case and its source, none in the records checked, or unknown. List the follow-up questions that this answer opens.
+Try “Any cases where ___?” Record a case and its source, none in the records checked, or unknown. Start each follow-up with a different word. State what answer it seeks.
 
-| Possible next question | If I find ___, I can ask… | Open, waiting or parked? Why? |
+| Opening word and full question | What would its answer tell me? | Which answer opens it? Status? |
 |---|---|---|
 | Branch A | | |
 | Branch B | | |

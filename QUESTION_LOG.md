@@ -1,6 +1,6 @@
 # Question log
 
-This is the living part of the Question Tree. Add an entry when a question changes what someone can investigate. If a new wording serves an existing purpose, record it as a variation under that entry. Give each entry an opener, when to use it, an example invented for teaching, and the answer that opens the next branch. Keep real project records, results and links in their own repositories.
+This is the living part of the Question Tree. Add an entry when a question changes what someone can investigate. If a new wording serves an existing purpose, record it as a variation under that entry. Within each set of branches, use different first words and specify the different answer each question seeks. If two phrasings always ask for the same thing under the stated assumptions, keep them together. Give each entry an opener, when to use it, an example invented for teaching, and the answer that opens the next branch. Keep real project records, results and links in their own repositories.
 
 ## What did our selection rule leave out?
 
@@ -8,7 +8,7 @@ This is the living part of the Question Tree. Add an entry when a question chang
 
 **Invented example.** A school garden club planted 30 individually labeled seeds. To compare seedling heights at day ten, it kept the 21 that had sprouted. What did that rule leave out? Six seeds were checked and had no sprout. Three had no day-ten entry. The height table answers a question about seedlings. The full log opens a second question about all seeds planted.
 
-**Which answer opens which branch?** For “How many had failed to sprout by day ten?”, six are confirmed and three are unresolved. The fraction is between 6/30 and 9/30 (20%–30%). If the club finds dated photographs covering those three labels on day ten, it can narrow that range. A count made a week later cannot by itself resolve their day-ten status.
+**Branch decision.** For “How many had failed to sprout by day ten?”, six are confirmed and three are unresolved. The fraction is between 6/30 and 9/30 (20%–30%). If the club finds dated photographs covering those three labels on day ten, it can narrow that range. A count made a week later cannot by itself resolve their day-ten status.
 
 **Try it in your own words.** “We kept ___ because ___. What did that leave out, and what could those cases tell us?” A useful follow-up is “Were those cases checked and ruled out, or did nobody check?”
 
@@ -18,6 +18,20 @@ This is the living part of the Question Tree. Add an entry when a question chang
 
 **Invented example.** A puzzle editor sorts twelve made-up riddles into “easy” and “hard.” A week later she sees the same riddles in a new order with her earlier labels hidden. She changes three labels. A separate session using revised instructions produces four changes. The extra change alone cannot tell her what the instructions did: the sessions also took place on different days.
 
-**Which answer opens which branch?** The three changes open “Which riddles were borderline under the original instructions?” To test the revised instructions, she can assign several editors to receive the same or revised instructions on their second pass and compare changes under the two assignments. If she kept only total counts of easy riddles, she first needs paired labels to identify switches.
+**Branch decision.** The three changes open “Which riddles were borderline under the original instructions?” To test the revised instructions, she can assign several editors to receive the same or revised instructions on their second pass and compare changes under the two assignments. If she kept only total counts of easy riddles, she first needs paired labels to identify switches.
 
 **Try it in your own words.** “Before I explain this change, how much variation do I see when I do the original task again?”
+
+## Must the same choice work for everyone?
+
+**When to ask it.** A sentence can mean that each person has a suitable choice, or that one choice suits everyone. Ask what decision depends on the difference.
+
+**Invented example.** Two volunteers can each cover a shift. Noor is available only on Tuesday and Kit only on Friday. Staffing one shift per volunteer is possible. Staffing one shift together is still an open scheduling problem.
+
+| Distinct opener and branch | What its answer supplies |
+|---|---|
+| Who can cover at least one shift? | The list of available volunteers. |
+| Which shift can both attend? | A shared time, if one exists. |
+| Must they work together? | The coordinator’s requirement, which determines which reading matters. |
+
+**Branch decision.** If they must work together, seek another time. If separate shifts meet the requirement, assign the two available shifts.

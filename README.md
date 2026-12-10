@@ -1,7 +1,8 @@
 # The Question Tree
 
-Joe Lewis’s working thesis on using eight questions to choose a research direction, recognize when an answer opens a branch, and decide when to invent a new approach with AI.
+Joe Lewis calls the Question Tree “word math.” It is a way to explore how people can word and interpret a question, check what follows from each reading, and use the answers to choose the next branch. Each question in a branching set starts with a different word and asks for a distinct piece of information.
 
+- [See two readings give different answers on the same facts](THESIS.md#word-math-in-practice) · [Replay the 16-case example](word_math_example.py)
 - [Start with “Which?” and find an example for your role](THESIS.md#start-with-which)
 - [Use “Any?” to open several follow-up questions](THESIS.md#how-any-opens-a-bigger-branch)
 - [Browse the living log of question starters and invented examples](QUESTION_LOG.md)

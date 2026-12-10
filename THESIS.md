@@ -6,6 +6,8 @@ Drafted with AI assistance. All teaching examples and practice records were inve
 
 ### The claim
 
+I call the Question Tree **word math**. It maps the ways we can word a question, the meanings someone could reasonably take from it, and the answers each meaning permits. An answer can open several branches. When writing questions beside one another, give each a different first word and name what new distinction it investigates.
+
 A beginner can start with a puzzled observation and no theory. The hard part is deciding what to ask *next*. My proposal is that learners can make that decision more efficiently by writing down which earlier answer a new question depends on. When the answer arrives, they can follow the branch it opens. When the available answers cannot separate two ideas, they have a reason to intervene creatively. An AI can propose possibilities. The learner decides what would count as evidence and whether the route is open.
 
 This thesis makes a testable prediction. After equal practice time, learners taught the question tree will reach a defensible next question sooner on a fresh topic and justify it at least as well as learners who practiced with ordinary AI assistance. A defensible next question names an uncertainty, cites an answer already established or a specific missing observation, and explains how different findings would change the route. People with different backgrounds should be able to enter the exercise. Its reach and efficiency still need to be measured.
@@ -16,6 +18,22 @@ When I decide which route to follow, I ask eight questions, even when one sounds
 
 The tree is a method for directing inquiry across fields. Each field supplies its own standards for an answer. The practice of designing a comparison that distinguishes rival explanations has a precedent in John Platt’s account of strong inference.[^1] For a field you are new to, pick a claim its practitioners debate. Find one example of what they accept as an answer and ask what would change their minds. Use that standard to choose your checks. The question tree also accommodates proofs, interpretations, designs and judgments about values. In those cases a next step might be a counterexample, a closer reading, a prototype or a conversation with the people affected.
 
+### Word math in practice
+
+Start with a sentence, write its plausible readings in plain language, then hold the facts fixed. Look for a case where the readings give different answers. Two wordings can also express the same idea. Record those together as variations. The tree grows as readers offer meanings or examples you missed.
+
+Imagine a card with two notes, C and G. **“Can every singer sing a note on the card?”** One reader hears “each singer can sing at least one of the notes.” Another hears “there is one note that all singers can sing.” Imagine Jo can sing only C and Sam only G. The first reading yields yes. The second yields no. For two solos the first answer might be enough. For a line sung in unison the shared note matters.
+
+| Question from the same starting point | What an answer would give us |
+|---|---|
+| Who can sing at least one listed note? | A list of singers. In this example, Jo and Sam. |
+| Which listed notes can both singers sing? | A list of shared notes. Here the list is empty. |
+| Must they sing in unison for this arrangement? | A requirement to check in the score or with the arranger. The singers’ ranges alone cannot answer it. |
+
+**What can we count?** In this toy problem each singer–note pairing is marked yes or no. With two singers and two notes, there are four marks and 16 possible charts. In seven charts both readings yield yes. In two, every singer has a note of their own but there is no shared note. In seven, both readings yield no. A shared note always satisfies the first reading too. These counts cover the 16 specified charts. Other contexts, other meanings of “can,” and other ways of asking remain open.
+
+**Try it with AI.** Give the AI your sentence and ask for plausible readings. Ask it to produce one set of facts that makes the readings disagree. Check that example yourself. Then write a follow-up for each unresolved distinction, using a different opening word for each branch. Ask the speaker which reading they intended if that choice matters.
+
 ### Start with Which
 
 Use the tree whenever the next step depends on something you still need to learn. You can begin with one question in your own words. **Which?** is a useful opener when you have a choice to make. Keep “both,” “another possibility” and “too early to tell” available when they fit.
@@ -23,17 +41,17 @@ Use the tree whenever the next step depends on something you still need to learn
 | Who might use it? | A question they could start with |
 |---|---|
 | A student choosing a topic | Which of my questions could I investigate with the sources I can actually get? |
-| A teacher helping a stuck learner | Which step can you explain in your own words, and where do you first need help? |
-| A researcher comparing explanations | Which observation would make one explanation more plausible than the other? |
-| A designer choosing a prototype | Which handle can a person using one hand open on the first try? |
-| A historian checking a claim | Which source could show whether a proposed rule ever took effect? |
+| A teacher helping a stuck learner | Where does the learner first need help explaining a step? |
+| A researcher comparing explanations | What observation would favor one explanation over the other? |
+| A designer choosing a prototype | Can someone open this handle with one hand on the first try? |
+| A historian checking a claim | Did the proposed rule take effect, according to the dated records? |
 | A community group making a decision | Whose experience is missing, and which choice might change if we heard it? |
 
 **Try three questions aloud.** “Which possibility should I look at first?” “What would help me tell?” “If I found that, where would I go next?” Write just the next branch that matters. A designer who wants a handle to be “better” can replace that word with “opens on the first try.” Someone who values comfort could ask about discomfort after repeated use. The same prototypes now invite different checks.
 
-**Change the wording to fit the job.** If you have no options yet, try “What else might explain this?” If timing matters, try “Before or after what?” If the conclusion seems too broad, try “Under which conditions would this change?” You can rephrase, reorder or add starters. When you develop a branch fully, return to the original eight perspectives and record the answers or gaps. “Which?” can help you enter or move between them.
+**Change the wording to fit the job.** If you have no options yet, try “What else might explain this?” If timing matters, try “Before or after what?” If the conclusion seems too broad, try “Under which conditions would this change?” Rephrase or reorder the starters. Check the first word of each sibling question and the distinction it investigates. When you develop a branch fully, return to the original eight perspectives and record the answers or gaps. “Which?” can help you enter or move between them.
 
-**A prompt for AI.** “I’m trying to decide ___. Ask me one question at a time in everyday language. Start with ‘Which?’ if there are choices. If I’m missing an option, help me name it. After I answer, ask what I could check and which branch that check would open.”
+**A prompt for AI.** “I’m trying to decide ___. Ask me one question at a time in everyday language. Use ‘Which?’ to compare choices. Give each new branch a different opener and tell me what kind of answer it seeks. After I answer, ask what I could check and which branch that check would open.”
 
 ### What makes a branch grow?
 
@@ -41,14 +59,14 @@ An observation starts a tree. A root states something you want to decide. A bran
 
 | Ask at every node | What to put on paper |
 |---|---|
-| Who? | Who has the experience, supplies the evidence or bears the consequence? Whose view is missing? |
-| What? | What are you asking? Would a proof, observation, interpretation, design or reasoned judgment answer it? |
-| Where? | In which setting, population or part of the record does it apply? |
-| Why? | Why does the observation favor this account? What else could produce it? |
-| When? | What had happened by the time the observation or decision was recorded? |
+| Who? | Who has the experience, supplies the evidence or bears the consequence? |
+| What? | What kind of answer would settle the question in this field? |
+| Where? | Where does the claim apply? Name the setting, population or part of the record. |
+| Why? | Why does the observation favor this account over a rival? |
+| When? | When was the observation recorded relative to the event? |
 | How? | How could someone check the reasoning, source or observation? |
 | If? | If an assumption, viewpoint or condition changed, which answers would come apart? |
-| Can? | Can the available evidence settle this question? Which branch does the answer open? |
+| Can? | Can the available evidence settle this question and open the next branch? |
 
 Give each distinct question four checks. Choose checks that fit the claim. For a proof you might check the definitions, each deduction, a boundary case and a possible counterexample. For an interpretation you might check the source, context, a rival reading and a passage that challenges yours. Record what each check establishes and where it falls short. Four readings of one document still share one source.
 
@@ -75,7 +93,7 @@ Give each distinct question four checks. Choose checks that fit the claim. For a
 | Mathematics. Does rotating any four-bead loop give four distinct arrangements? | Define an arrangement relative to a fixed starting mark. Red–blue–red–blue repeats after two turns. That settles “always” and opens “Which loops repeat early?” |
 | Natural science. Why do paper seed models drift to one side in a classroom? | Reverse the launch rig while leaving the room fan fixed. If drift reverses with the rig, investigate the release. If it tracks the room, map airflow. Repeat before attributing a cause. |
 | History. Did a fictional town’s “lantern levy” become law? | A draft ordinance establishes a proposal. An adopted ordinance opens a question about enforcement. To ask who paid, seek a ledger. A missing ledger leaves collection open. |
-| Social science. Why do workshop participants skip a group critique? | Private interviews could reveal a scheduling conflict or reluctance to speak. Check how non-attendees were recruited before judging how widespread either reason is. |
+| Social science. What keeps workshop participants from attending a group critique? | Private interviews could reveal a scheduling conflict or reluctance to speak. Check how non-attendees were recruited before judging how widespread either reason is. |
 | Arts and humanities. Who speaks in an unsigned verse of an invented duet? | Mark pronouns and stage directions. If both singers fit the text, compare what changes when each sings it. A performance can support a reading while authorial intent stays open. |
 | Design and ethics. Which entrance should a model exhibition use? | Measure travel distances and ask visitors which barriers matter. If the shortest route lacks step-free access, the group must justify its priority before ranking designs. |
 
@@ -116,7 +134,7 @@ Start with paper, a voice note or a shared document. Learners need one observati
 | 23–33 min | Write four checks for one branch. Open a primary source and mark the exact passage or data. If the current evidence fits both accounts, invent an observation that separates them. |
 | 33–40 min | Trade trees. A peer challenges the weakest permission to proceed. Close AI and independently write the conclusion, next question and reopening condition. |
 
-**A prompt a beginner can reuse.** “My field is ___. My question is ___. I think an answer would take the form of ___. Here is what I have verified ___. Ask me Who, What, Where, Why, When, How, If and Can. Suggest two routes and label each with the answer that opens it. If both still fit, propose a way to tell them apart that makes sense in this field. Ask me to choose four checks. Mark missing evidence and wait for my verification.”
+**A prompt a beginner can reuse.** “My field is ___. My question is ___. I think an answer would take the form of ___. Here is what I have verified ___. Ask me Who, What, Where, Why, When, How, If and Can. Write two branches with different opening words. Label each with the answer that opens it. If both still fit, propose a way to tell them apart that makes sense in this field. Ask me to choose four checks. Mark missing evidence and wait for my verification.”
 
 **Try it without the answer first.** A fictional kite maker winds 12 metres of line onto the Birch spool in 36 seconds and 24 metres onto the Cedar spool in 48 seconds. A shop wants to promise customers the quicker spool for a 12-metre kite. Write what the two observations settle, which branch is still waiting and one comparison you would invent. Both records were made up for this exercise.
 
