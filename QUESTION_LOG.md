@@ -80,3 +80,13 @@ A student can use a rule when the exercise tells them which rule to use. In a mi
 **Invented example.** A library puts a large poster by the door and a small one by the stairs. More visitors stop at the door. The designer thinks the larger print helped. A wheelchair user points out that the route to the door is different. A visitor counter can tell where someone stopped, but its count gives no reason. Put the small poster at the door and the large one by the stairs in comparable time slots. Those two missing combinations let the library compare sizes at each location.
 
 **Branch decision.** “Where did people stop?” is answerable now. “Would the smaller sign also draw attention at the door?” needs a new observation. “Whose route still goes uncounted?” changes what the next observer needs to record.
+
+## Before the outcome is known, which observation would change the odds?
+
+Imagine a game where two fair six-sided dice are rolled one at a time. You win if their sum is at least nine. Write two versions on word cards: “Can the sum reach nine?” and “The sum can reach nine.” Both use the same five words. The second makes a claim about what is possible. To make a forecast, also say how likely the win is and when you are making the call.
+
+**Change the standpoint.** A spectator hears the first die land behind a screen. A player sees its face. Both must give odds before the second die lands. “What could the spectator know?” opens the baseline branch. Ten of the 36 equally likely ordered rolls win, so the spectator gives 10/36. “Which face did the player see?” opens the update branch. If the first die shows 1, 2, 3, 4, 5 or 6, the player's corresponding odds of winning are 0/6, 0/6, 1/6, 2/6, 3/6 or 4/6. “When should we lock the forecasts?” gives the scorekeeper a rule: record both before the second roll, then reveal it.
+
+**Check whether branching helped.** Score each forecast by squaring its distance from the outcome (1 for a win, 0 otherwise). Across all 36 possibilities, the spectator's mean error is 65/324, about 0.201. The player's is 5/36, about 0.139. Lower is better. This example isolates the value of seeing the first die. It leaves open whether a Question Tree helps people choose informative clues in messier settings.
+
+For an open-world question, define the event and deadline, record the ordinary success rate and name a clue you could observe in time. Write down what would raise *and* lower your estimate. If the clue stays hidden, keep the baseline. To test the method, save dated forecasts from both approaches and score them on the same future cases. An AI can suggest branches. Their probabilities need data or clearly stated assumptions.
