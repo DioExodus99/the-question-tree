@@ -98,6 +98,12 @@ Give each distinct question four checks. Choose checks that fit the claim. For a
 
 **Read a fictional follow-up.** In 24 new games, Orchard wins 9 of 12 when it starts and 4 of 12 when Quarry starts. Thus Quarry wins 8 of its 12 starts. The starter wins 17 of 24 games, while Orchard wins 13 of 24 overall. These invented counts make turn order worth testing next. They leave room for chance, skill and a route effect. The first twelve games supplied the question and are excluded from these totals.
 
+### How Any opens a bigger branch
+
+Ask “Any games where Quarry went first?” One verified case opens several questions. **Who won? How often did the starter win across both routes? Would that pattern repeat if the players swapped routes?** The case establishes that it happened. Each follow-up needs its own evidence.
+
+In the first twelve games, Orchard always started. This opens “How could we give Quarry the first turn?” If the starter is missing from the record, ask “Where could we find it?” Use “Any?” again wherever a new branch needs an example or exception.
+
 ### Teaching the move in 40 minutes
 
 Start with paper, a voice note or a shared document. Learners need one observation, a partner if available, and a short source, proof or practice record they can inspect. No specialist notation is necessary. The facilitator asks “Which answer gave you permission to go there?” whenever a learner moves to another branch.

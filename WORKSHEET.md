@@ -24,6 +24,8 @@
 
 ### Which answer would open each branch?
 
+Try “Any cases where ___?” Record a case and its source, none in the records checked, or unknown. List the follow-up questions that this answer opens.
+
 | Possible next question | If I find ___, I can ask… | Open, waiting or parked? Why? |
 |---|---|---|
 | Branch A | | |

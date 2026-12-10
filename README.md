@@ -3,6 +3,7 @@
 Joe Lewis’s working thesis on using eight questions to choose a research direction, recognize when an answer opens a branch, and decide when to invent a new approach with AI.
 
 - [Start with “Which?” and find an example for your role](THESIS.md#start-with-which)
+- [Use “Any?” to open several follow-up questions](THESIS.md#how-any-opens-a-bigger-branch)
 - [Read the standalone thesis](THESIS.md)
 - [Download the editable thesis for Word](The_Question_Tree_Thesis.docx)
 - [Use the research worksheet](WORKSHEET.md) or [download the editable Word worksheet](Question_Tree_Worksheet.docx)
