@@ -35,3 +35,12 @@ This is the living part of the Question Tree. Add an entry when a question chang
 | Must they work together? | The coordinator’s requirement, which determines which reading matters. |
 
 **Branch decision.** If they must work together, seek another time. If separate shifts meet the requirement, assign the two available shifts.
+
+
+## Can swapping two words reverse what I need to check?
+
+**Before drawing a branch.** Write “Can owls see mice?” on four cards. Swap only the animal names and ask “Can mice see owls?” All four words survive. The observer and the thing seen have traded places. These two arrangements share an opener because they come from the word-order exercise.
+
+**Invented example.** In a picture-book scene an owl outside spots a mouse through a window. The scene shows only the owl’s view. It settles the first question for that moment. The mouse’s view is still open.
+
+**Branch decision.** Put the unresolved question on the tree. “Which way is the mouse facing?” asks for a detail in the drawing. “Does the next panel show the owl from the mouse’s seat?” asks for a second view. A panel from that seat could settle whether the owl is visible there.

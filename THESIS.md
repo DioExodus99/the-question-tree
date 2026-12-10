@@ -2,13 +2,13 @@
 ## How to choose and invent research questions across fields with AI
 
 **Joe Lewis · Working methods thesis · December 10, 2026**  
-Drafted with AI assistance. All teaching examples and practice records were invented for this thesis.
+Drafted with AI assistance. The practice records are fictional.
 
 ### The claim
 
-I call the Question Tree **word math**. It maps the ways we can word a question, the meanings someone could reasonably take from it, and the answers each meaning permits. An answer can open several branches. When writing questions beside one another, give each a different first word and name what new distinction it investigates.
+I do **word math** before I put a question on the tree. I keep the words, count their possible orders, and read the arrangements to hear what each could mean. Then I choose a question. Its answer can open several branches. I give those questions different first words and say what each asks me to find out.
 
-A beginner can start with a puzzled observation and no theory. The hard part is deciding what to ask *next*. My proposal is that learners can make that decision more efficiently by writing down which earlier answer a new question depends on. When the answer arrives, they can follow the branch it opens. When the available answers cannot separate two ideas, they have a reason to intervene creatively. An AI can propose possibilities. The learner decides what would count as evidence and whether the route is open.
+A beginner can start with a puzzling observation. To decide what to ask *next*, write down which earlier answer the new question depends on. When the answer arrives, follow the branch it opens. When the available answers fit two ideas, invent a way to tell them apart. An AI can propose possibilities. The learner decides what would count as evidence and whether the route is open.
 
 This thesis makes a testable prediction. After equal practice time, learners taught the question tree will reach a defensible next question sooner on a fresh topic and justify it at least as well as learners who practiced with ordinary AI assistance. A defensible next question names an uncertainty, cites an answer already established or a specific missing observation, and explains how different findings would change the route. People with different backgrounds should be able to enter the exercise. Its reach and efficiency still need to be measured.
 
@@ -20,7 +20,15 @@ The tree is a method for directing inquiry across fields. Each field supplies it
 
 ### Word math in practice
 
-Start with a sentence, write its plausible readings in plain language, then hold the facts fixed. Look for a case where the readings give different answers. Two wordings can also express the same idea. Record those together as variations. The tree grows as readers offer meanings or examples you missed.
+**“What does the fox say?”** Lay out five word cards, one each for what, does, the, fox, say. Use each card once. Slide “what” from the front to the end and read it aloud. **“Does the fox say what?”** The first question asks someone to supply the sound or line. The second can be an echo from someone who missed the line. In a puppet rehearsal, it could also mean “Does the fox say ‘what’?” The actor can check the script and answer yes or no. The quotation marks show which word the actor is checking. They add no word to the five cards.
+
+**Count the orders.** Any of the five words can go first. For each choice there are four words left for second place, then three, then two, then one. That gives 5 × 4 × 3 × 2 × 1 = 120 distinct orders. There are 24 starting with each word. Capitalization, punctuation and stress can help you read an order aloud. They have no separate entry in this count. For a sentence with repeated words, divide the factorial of its length by the factorial of each word’s frequency. Swapping two identical cards otherwise counts the same wording twice.
+
+**Decide what goes on the tree.** “Fox the say what does” uses all five cards, but a listener would need more context to hear an English question in it. Keep its place in the count. For a readable order, write who might say it and what would answer it. Group orders that ask for the same information. In the rehearsal, learning that the actor wants the exact printed word opens a check of the script. A request for the sound opens a different question for the performer.
+
+### When one question has two readings
+
+After choosing an order, write its plausible readings in plain language and hold the facts fixed. Look for a case in which the answers come apart.
 
 Imagine a card with two notes, C and G. **“Can every singer sing a note on the card?”** One reader hears “each singer can sing at least one of the notes.” Another hears “there is one note that all singers can sing.” Imagine Jo can sing only C and Sam only G. The first reading yields yes. The second yields no. For two solos the first answer might be enough. For a line sung in unison the shared note matters.
 
@@ -30,9 +38,9 @@ Imagine a card with two notes, C and G. **“Can every singer sing a note on the
 | Which listed notes can both singers sing? | A list of shared notes. Here the list is empty. |
 | Must they sing in unison for this arrangement? | A requirement to check in the score or with the arranger. The singers’ ranges alone cannot answer it. |
 
-**What can we count?** In this toy problem each singer–note pairing is marked yes or no. With two singers and two notes, there are four marks and 16 possible charts. In seven charts both readings yield yes. In two, every singer has a note of their own but there is no shared note. In seven, both readings yield no. A shared note always satisfies the first reading too. These counts cover the 16 specified charts. Other contexts, other meanings of “can,” and other ways of asking remain open.
+**Counting possible charts.** In this toy problem each singer–note pairing is marked yes or no. With two singers and two notes, there are four marks and 16 possible charts. In seven charts both readings yield yes. In two, every singer has a note of their own but there is no shared note. In seven, both readings yield no. A shared note always satisfies the first reading too. These counts cover the 16 specified charts. Other contexts, other meanings of “can,” and other ways of asking remain open.
 
-**Try it with AI.** Give the AI your sentence and ask for plausible readings. Ask it to produce one set of facts that makes the readings disagree. Check that example yourself. Then write a follow-up for each unresolved distinction, using a different opening word for each branch. Ask the speaker which reading they intended if that choice matters.
+**Try it with AI.** Give the AI a short sentence. Ask it to keep the exact words, generate their distinct orders and label which orders it reviewed for meaning. Check that each candidate uses every original word exactly as often. Choose one readable order and ask for plausible readings. Ask it to produce one set of facts that makes the readings disagree. Check that example yourself. Then write a follow-up for each unresolved distinction, using a different opening word for each branch. Ask the speaker which reading they intended if that choice matters.
 
 ### Start with Which
 
@@ -128,7 +136,7 @@ Start with paper, a voice note or a shared document. Learners need one observati
 
 | Time | Learner action |
 |---|---|
-| 0–5 min | Write something you noticed or want to change. Specify whose outcome matters. Choose the kind of answer your field can support. |
+| 0–5 min | Write a short question about something you noticed. Rearrange its words, read two orders aloud and choose one for the tree. Say whose outcome matters. |
 | 5–13 min | Apply the eight words. Keep one question that feels too obvious. Mark which answers require a person, a record or a measurement. |
 | 13–23 min | Ask AI for two explanations that fit. Draw two branches. Put a prerequisite on each connection. Choose which route is open, waiting or needs redesign. |
 | 23–33 min | Write four checks for one branch. Open a primary source and mark the exact passage or data. If the current evidence fits both accounts, invent an observation that separates them. |

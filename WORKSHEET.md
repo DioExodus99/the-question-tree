@@ -1,13 +1,14 @@
 # My question tree
 ## An editable worksheet for one round of research
 
-**Start with one question.** Try “Which ___?” when you have choices, or “What else might explain ___?” when you need ideas. Write two possible readings of your question. Try one set of facts on both.
+**Before drawing the tree**, write a short question. Use every word exactly as often as it appears. Count the possible orders. Read two aloud, record what each asks and choose one for the tree.
 
 | Start with your own observation | Your words |
 |---|---|
-| What I noticed or want to decide… | |
-| Whose viewpoint or criterion matters? | |
-| My wording and its possible readings… | |
+| Original words and number of distinct orders | |
+| First order and what would answer it | |
+| Second order and what would answer it | |
+| Order I chose, whose view matters and why | |
 
 ### Use the eight perspectives when you explore a branch
 
