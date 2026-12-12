@@ -246,3 +246,11 @@ Follow one identifiable bird across visits. Predict its next landing before it b
 **Invented example.** A town has 60 residents who prefer a morning market and 40 who prefer an evening market. A daytime poll reaches half the morning group and a quarter of the evening group. Morning wins 30 to 10. An evening poll swaps those fractions. Evening wins 20 to 15. Nobody changed their mind.
 
 **Branch decision.** “Whose chance of being counted changed?” comes first. “Could we ask the same panel both times?” opens when the same people can be reached. “How far could the result move if we missed people?” stays open when we only have the totals. Until the contact pattern is known, describe who answered each poll and leave the town's preference unresolved.
+
+## Which independent example tells us what the two labels mean?
+
+**When to ask it.** You can sort records into two consistent groups and still have no way to tell which group has which name. Try exchanging the names. If every internal check still works, look for an example whose identity is established separately.
+
+**Invented example.** A library finds two boxes of printing plates. The catalog marks each plate with a triangle or a circle. The symbols perfectly separate two editions of a book, but the key is lost. Counting another thousand symbols will leave both assignments possible. A dated first-edition copy with a distinctive chipped letter can connect that edition to a particular plate.
+
+**Branch decision.** “Where else does the damaged letter appear?” tests whether the mark uniquely identifies a plate. “Did the printer reuse it for the second edition?” tests whether the match holds across editions. “Could an independently dated copy settle the other group?” opens if the first match is ambiguous. Until a match survives those checks, keep the groups and leave their names open.
