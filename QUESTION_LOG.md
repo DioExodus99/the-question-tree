@@ -238,3 +238,11 @@ Follow one identifiable bird across visits. Predict its next landing before it b
 **Invented example.** A print shop is asked to replace an old contact number in a booklet and leave the matching digits in its catalog codes alone. Two editors each fix all 12 phone listings. One also changes four catalog codes. Counting only updated phone listings makes the two edits look equally good.
 
 **Branch decision.** “Where else did the digit string occur?” establishes the places at risk. “Were all those copies supposed to change?” defines the boundary. “Can a second reader check a sample of untouched codes?” tests whether the boundary held. If the original booklet is missing, leave the collateral changes unscored.
+
+## Flipping who is easiest to reach, would we still pick the same winner?
+
+**When to ask it.** A result can depend on which people are easy to count. Swap the collection conditions while holding the underlying preferences fixed. Check whether the ranking follows the preference or the access route.
+
+**Invented example.** A town has 60 residents who prefer a morning market and 40 who prefer an evening market. A daytime poll reaches half the morning group and a quarter of the evening group. Morning wins 30 to 10. An evening poll swaps those fractions. Evening wins 20 to 15. Nobody changed their mind.
+
+**Branch decision.** “Whose chance of being counted changed?” comes first. “Could we ask the same panel both times?” opens when the same people can be reached. “How far could the result move if we missed people?” stays open when we only have the totals. Until the contact pattern is known, describe who answered each poll and leave the town's preference unresolved.
