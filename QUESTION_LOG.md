@@ -262,3 +262,11 @@ Follow one identifiable bird across visits. Predict its next landing before it b
 **Invented example.** An old theater schedule uses a star or a dot beside each actor. The symbols stand for matinee and evening performances, but the key is missing. Mira and Oz have stars on Saturday. Len has a dot. Either reading puts Mira and Oz in the same performance and Len in the other one. The cast can plan two rehearsals before anyone recovers the times.
 
 **Branch decision.** “Did the whole page use one key?” checks the shared convention. “Whose pairings stay intact when the symbols trade names?” opens if that check passes. “Which ticket stub fixes the times?” is necessary only for the branch that needs clock times. If each line used a different key, suspend the grouping too.
+
+## Absent the problem, what would the remedy still change?
+
+**When to ask it.** A fix may work while a problem exists and cause trouble once the problem has been removed. Try the remedy on a case known to be correct. Check what it still changes, even when the usual warning stays quiet.
+
+**Invented example.** A pottery studio adds extra glaze to bowls on the top shelf because its old kiln dries them unevenly. A replacement kiln heats evenly. The studio keeps the extra coat out of habit. A small trial with otherwise identical bowls shows that the extra coat now runs down the sides. The old rule needs a retirement test.
+
+**Branch decision.** “Where did the original defect occur?” defines the comparison. “Can we find a batch free of the defect?” opens the test. “Does the remedy leave that batch unharmed?” decides whether it can stay on by default. “Who checks when the equipment changes?” gives someone responsibility for repeating the test. If a clean comparison is unavailable, leave the effect of the remedy alone unresolved.
