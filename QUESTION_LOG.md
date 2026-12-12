@@ -206,3 +206,19 @@ Follow one identifiable bird across visits. Predict its next landing before it b
 **Invented example.** Two wooden tracks can join if their ends differ in height by at most 2 mm. One measurement places the difference somewhere between −4 and +4 mm. A better measurement narrows it to between −1 and +1 mm. Both ranges include zero. Only the second fits entirely inside the allowed gap.
 
 **Branch decision.** “Whose requirement sets the 2 mm limit?” asks what makes the margin meaningful. “Would a more precise gauge settle the decision?” opens if the range still crosses a limit. If the whole range is outside on one side, change the fit. If it is entirely inside, proceed under the stated measurement assumptions.
+
+## Once the support stops, how long does the result last?
+
+**When to ask it.** A change worked while help was available. Find out whether the help started something that can continue on its own.
+
+**Invented example.** A choir rehearses a song at 90 beats per minute with a metronome. On one take, the click stops after eight bars. On another it continues. The singers stay together on both takes for four more bars. By the end of the verse, the silent take reaches 104 beats per minute while the other stays at 90.
+
+**Branch decision.** “When does the tempo first drift beyond our agreed range?” opens once the range and a recording are available. “Would another starting tempo change the result?” opens after the first comparison. “Could the choir hear a click from somewhere else?” checks whether help really stopped. Observing only the first four bars would have missed the difference.
+
+## Maintaining the same result, what does each option consume?
+
+**When to ask it.** Two methods look equally successful at a checkpoint. Decide what must stay equal, then measure the effort needed to keep it that way.
+
+**Invented example.** Two teams keep a display of 40 folded paper cranes ready for visitors. Over six hours one team replaces 2 damaged cranes and the other replaces 17. Each replacement takes four minutes. The displays look alike at closing, but repairs took 8 minutes at one table and 68 at the other.
+
+**Branch decision.** “Which table had more visitors?” checks whether the two displays faced similar demands. “Where did the damage occur?” opens once someone has logged the replacements. “If the teams traded tables, would the workload follow the team or the location?” separates two possible explanations. If nobody counted the replacements, leave the cost question open.
