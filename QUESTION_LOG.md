@@ -124,3 +124,35 @@ Follow one identifiable bird across visits. Predict its next landing before it b
 **Invented example.** Two bookshop clerks disagree about which parcel is processed first. One thinks the clerk picks the nearest parcel. The other thinks the clerk picks the oldest. Today the oldest parcel is also the nearest. Both explanations predict the same choice. Move the newer parcel closer without changing either arrival time. Write down both predictions before observing what happens. A different clerk, an urgent label, or moving the desk at the same time would make that comparison harder to interpret.
 
 **How to use it.** List the facts each rule reads. Pick a fact used by only one rule. Work out how much it must change before that rule switches its answer, and check that the other rule still gives its original answer. If several changes work, choose one a second observer can verify.
+
+## Only children read poems?
+
+**Word math.** Write four different words on cards. “Only children read poems?” and “Children read only poems?” are two natural ways to check a surprising claim aloud. The four cards have 4 × 3 × 2 × 1 = 24 possible orders. Most orders would make awkward questions. In these two, moving *only* changes which observation would settle the issue.
+
+**Invented example.** At a reading festival, children read poems and short stories. Adults read essays. That complete program supports the first reading because every poetry reader is a child. A child reading a short story rules out the second reading.
+
+**Branch decision.** “Who read a poem?” needs a list of people. “Which pieces did the children read?” needs a list of texts. If the program omits the adult sessions, the first question has to wait. The short story still settles the second one. Try moving *only* in a sentence of your own, then invent one case where the answers split.
+
+## Elsewhere, what must shrink to make room for this increase?
+
+**When to ask it.** You know one part grew and suspect the total stayed fixed. Check what counts toward that total before looking for a cause.
+
+**Invented example.** A mosaic has 60 tiles. The design changes from 20 blue, 25 gold and 15 white to 28 blue, 17 gold and 15 white. Eight more blue tiles force eight fewer nonblue tiles. The count of blue alone cannot tell you which color gave up space. A second artist could have removed eight white tiles instead.
+
+**Branch decision.** “Did the frame grow?” checks the constraint. If it stayed at 60 filled spaces, “Where did the eight spaces come from?” opens. If the frame grew, count the new spaces before attributing any loss to another color. Ask an AI to draw up two valid inventories with different donors as a check on the inference.
+
+## Despite an unchanged total, who switched places?
+
+**When to ask it.** The group looks stable and a decision depends on individual continuity.
+
+**Invented example.** A choir has twelve singers. Six volunteer for the winter concert and six for the spring concert. Both lists could contain the same six names or completely different names. The coordinator finds four names on both lists. That means two people stopped volunteering, two joined, and four volunteered for neither concert.
+
+**Branch decision.** “How many names appear twice?” unlocks the count of changes if the roster is fixed. “Why did those singers change their plans?” needs a separate source, such as interviews. With only the two totals, leave the number of switchers between zero and twelve.
+
+## Without using the skill, could someone pass the test?
+
+**When to ask it.** An assessment looks convincing, but a shortcut might earn the same score. Give a second solver access only to the suspected shortcut.
+
+**Invented example.** A geology teacher makes eight cards. The four igneous rocks happen to be on glossy paper and the four sedimentary rocks on matte paper. A player who covers the pictures and guesses from the paper alone can score eight out of eight with the right rule.
+
+**Branch decision.** “Can the player still sort a fresh deck?” becomes informative once each rock group appears on two glossy and two matte cards. A rule using paper alone now gets four out of eight. “Which features of the rocks did the player use?” needs another check, such as asking the player to explain a new specimen. Finding a shortcut shows the test allowed it. It does not establish that any particular student used it.
