@@ -222,3 +222,19 @@ Follow one identifiable bird across visits. Predict its next landing before it b
 **Invented example.** Two teams keep a display of 40 folded paper cranes ready for visitors. Over six hours one team replaces 2 damaged cranes and the other replaces 17. Each replacement takes four minutes. The displays look alike at closing, but repairs took 8 minutes at one table and 68 at the other.
 
 **Branch decision.** “Which table had more visitors?” checks whether the two displays faced similar demands. “Where did the damage occur?” opens once someone has logged the replacements. “If the teams traded tables, would the workload follow the team or the location?” separates two possible explanations. If nobody counted the replacements, leave the cost question open.
+
+## Among everyone who could have tried, who actually did?
+
+**When to ask it.** A low success count can come from a lack of opportunity, a decision to skip the task or difficulty completing it. Count each step.
+
+**Invented example.** A library gives 100 visitors a map with a puzzle on the back. Forty turn the map over, 20 try the puzzle and 15 solve it. The library reached 15 successful visitors per 100 maps. Among people who tried the puzzle, 15 of 20 solved it. A blank answer alone gives no reason for the blank.
+
+**Branch decision.** “Did readers notice the puzzle?” opens before a question about difficulty. “Which clues caused trouble?” needs a record of attempts. “Would a sign on the front increase participation?” tests the route into the task. If all you have is a box of correct entries, stop before estimating the success rate.
+
+## Aside from the intended change, what had to stay untouched?
+
+**When to ask it.** A task can appear successful even if the same operation also changed something outside the request. Choose one detail to protect before you score the work.
+
+**Invented example.** A print shop is asked to replace an old contact number in a booklet and leave the matching digits in its catalog codes alone. Two editors each fix all 12 phone listings. One also changes four catalog codes. Counting only updated phone listings makes the two edits look equally good.
+
+**Branch decision.** “Where else did the digit string occur?” establishes the places at risk. “Were all those copies supposed to change?” defines the boundary. “Can a second reader check a sample of untouched codes?” tests whether the boundary held. If the original booklet is missing, leave the collateral changes unscored.
