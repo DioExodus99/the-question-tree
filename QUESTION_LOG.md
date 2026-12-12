@@ -254,3 +254,11 @@ Follow one identifiable bird across visits. Predict its next landing before it b
 **Invented example.** A library finds two boxes of printing plates. The catalog marks each plate with a triangle or a circle. The symbols perfectly separate two editions of a book, but the key is lost. Counting another thousand symbols will leave both assignments possible. A dated first-edition copy with a distinctive chipped letter can connect that edition to a particular plate.
 
 **Branch decision.** “Where else does the damaged letter appear?” tests whether the mark uniquely identifies a plate. “Did the printer reuse it for the second edition?” tests whether the match holds across editions. “Could an independently dated copy settle the other group?” opens if the first match is ambiguous. Until a match survives those checks, keep the groups and leave their names open.
+
+## Regardless of the labels, which relationships survive?
+
+**When to ask it.** The names of two categories are uncertain, but all entries use the same convention. Exchange the names everywhere at once. Keep any conclusion that is true under both readings.
+
+**Invented example.** An old theater schedule uses a star or a dot beside each actor. The symbols stand for matinee and evening performances, but the key is missing. Mira and Oz have stars on Saturday. Len has a dot. Either reading puts Mira and Oz in the same performance and Len in the other one. The cast can plan two rehearsals before anyone recovers the times.
+
+**Branch decision.** “Did the whole page use one key?” checks the shared convention. “Whose pairings stay intact when the symbols trade names?” opens if that check passes. “Which ticket stub fixes the times?” is necessary only for the branch that needs clock times. If each line used a different key, suspend the grouping too.
