@@ -156,3 +156,29 @@ Follow one identifiable bird across visits. Predict its next landing before it b
 **Invented example.** A geology teacher makes eight cards. The four igneous rocks happen to be on glossy paper and the four sedimentary rocks on matte paper. A player who covers the pictures and guesses from the paper alone can score eight out of eight with the right rule.
 
 **Branch decision.** “Can the player still sort a fresh deck?” becomes informative once each rock group appears on two glossy and two matte cards. A rule using paper alone now gets four out of eight. “Which features of the rocks did the player use?” needs another check, such as asking the player to explain a new specimen. Finding a shortcut shows the test allowed it. It does not establish that any particular student used it.
+
+## During an observation, could the way we look change what happens?
+
+**When to ask it.** Someone has to enter a setting to collect information. Check both directions of influence.
+
+**Word math.** Lay out the four cards “Does counting change traffic?” and swap the nouns to get “Does traffic change counting?” These are two readings selected from 24 possible orders. Keeping the same first word is fine while rearranging the cards. Give the resulting branches distinct openers.
+
+**Invented example.** A toy railway club counts miniature trains by adding a lever to the track. The lever might slow the trains. Closely spaced trains might also cross before the lever resets, making the count too small.
+
+**Branch decision.** “Would the trains run faster without the lever?” opens if an overhead video can time the same route with and without it. “At what spacing does the lever miss a train?” opens if the video can also resolve individual crossings. A perfectly accurate count could still describe a railway slowed by its counter. Ask an AI to give a case where each check passes while the other fails.
+
+## Across how many independent origins does this claim appear?
+
+**When to ask it.** You have several records that appear to agree. Trace what produced them before deciding how many separate observations support the claim.
+
+**Invented example.** A town historian finds twelve postcards showing a vanished clock tower with blue hands. Nine reproduce one postcard artist’s painting. Three are based on a second painting. The second artist may have copied the first.
+
+**Branch decision.** “Whose sketch came from the square?” asks for the artists’ source material. “Were the two paintings made independently?” stays open while the second artist’s notes are missing. There are twelve prints and two known paintings. Either count alone would overstate what we know about independent views of the tower. A dated photograph would open a different route.
+
+## Following which event does the same action produce a different result?
+
+**When to ask it.** What just happened may still affect what you observe now. Holding today’s action fixed can reveal an effect of history.
+
+**Invented example.** A printmaker sees a gray tint on yellow posters. She prints the same yellow design after a black run and after a white run. If black always comes first on Monday and white always comes first on Friday, the calendar could explain the apparent pattern.
+
+**Branch decision.** “Can both sequences run on each day?” checks whether the calendar can be separated from the previous color. If yes, alternate their order across days and keep the cleaning routine fixed. “How long does the tint last?” opens if the same preceding color reliably predicts the tint. Inspect successive yellow posters. If the pattern vanishes, look for a different explanation.
