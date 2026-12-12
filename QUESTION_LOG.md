@@ -182,3 +182,27 @@ Follow one identifiable bird across visits. Predict its next landing before it b
 **Invented example.** A printmaker sees a gray tint on yellow posters. She prints the same yellow design after a black run and after a white run. If black always comes first on Monday and white always comes first on Friday, the calendar could explain the apparent pattern.
 
 **Branch decision.** “Can both sequences run on each day?” checks whether the calendar can be separated from the previous color. If yes, alternate their order across days and keep the cleaning routine fixed. “How long does the tint last?” opens if the same preceding color reliably predicts the tint. Inspect successive yellow posters. If the pattern vanishes, look for a different explanation.
+
+## Reversing the steps, would the final evidence still look identical?
+
+**When to ask it.** Two histories might leave exactly the same trace. Try to find out whether a better view of the final state could ever distinguish them.
+
+**Word math.** A walker makes two moves on an empty square grid. Take the four cards “Did north follow east?” and swap the directions to ask “Did east follow north?” Those are two readings among 24 orders. The first move changes, but each route arrives one square north and one square east of the start.
+
+**Branch decision.** “Where was the walker after one move?” opens if a midway photograph exists. “Could either route have crossed the painted square immediately east of the start?” points to a different clue, such as a paint mark on a shoe. If only the final coordinates survive, stop the order claim. Measuring those coordinates more precisely will never recover the missing move.
+
+## Past what point would the correction make the error larger?
+
+**When to ask it.** Someone suggests one fixed adjustment for many different cases. Compare it with leaving each case alone.
+
+**Invented example.** A costume maker expects each curtain to hang 6 cm too low, so she proposes trimming 6 cm from all of them. A curtain that was 2 cm too long ends up 4 cm too short. A curtain that was 5 cm too long ends up 1 cm too short. If an extra centimeter and a missing centimeter matter equally, the break-even error is 3 cm.
+
+**Branch decision.** “Which curtains exceed the break-even length?” opens once each has been measured against its intended length. “Are the two mistakes equally costly?” may send the maker back to the rule itself. If short curtains cannot be repaired, a reversible fold may be worth trying before cutting.
+
+## Within what range would two answers count as close enough?
+
+**When to ask it.** The decision requires showing that a difference is small. Define “small enough” from the intended use, then ask what differences the evidence still allows.
+
+**Invented example.** Two wooden tracks can join if their ends differ in height by at most 2 mm. One measurement places the difference somewhere between −4 and +4 mm. A better measurement narrows it to between −1 and +1 mm. Both ranges include zero. Only the second fits entirely inside the allowed gap.
+
+**Branch decision.** “Whose requirement sets the 2 mm limit?” asks what makes the margin meaningful. “Would a more precise gauge settle the decision?” opens if the range still crosses a limit. If the whole range is outside on one side, change the fit. If it is entirely inside, proceed under the stated measurement assumptions.
